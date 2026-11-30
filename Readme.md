@@ -7,7 +7,7 @@ The main idea I wanted to test out here is how a Normalizing Flow takes a simple
 ## The Math
 
 ### 1. Change of Variables
-A normalizing flow learns an invertible function $f$ that maps a simple latent variable $z \sim p_Z(z)$ (usually a standard normal $\mathcal{N}(0, I)$) to our data $x = f(z)$.
+A normalizing flow learns an invertible function $f$ that maps a simple latent variable $z \sim p_Z(z)$ (usually a standard normal $$\mathcal{N}(0, I)$$) to our data $x = f(z)$.
 
 Using the **change of variables** formula, we can calculate the exact probability density of $x$:
 
