@@ -48,10 +48,3 @@ Normalizing Flows tie into this in two cool ways:
    * A 2D example using **RealNVP** (alternating affine coupling layers).
    * Takes a 2D standard normal and shapes it into the non-linear **two moons** dataset.
 
-## Setup
-
-You just need Python 3 and a few standard libraries:
-
-```bash
-pip install torch matplotlib scikit-learn
-```
