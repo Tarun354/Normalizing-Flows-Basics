@@ -40,11 +40,11 @@ Normalizing Flows tie into this in two cool ways:
 
 ## What's in Here
 
-1. **`01_1d_affine_flow.ipynb`**
+1. **`1_1d_affine_flow.ipynb`**
    * A super basic 1D example to see the change-of-variables math in action.
    * Just learns a scale and shift to turn a standard normal into a target Gaussian.
 
-2. **`02_2d_realnvp_moons.ipynb`**
+2. **`2_2d_realnvp_moons.ipynb`**
    * A 2D example using **RealNVP** (alternating affine coupling layers).
    * Takes a 2D standard normal and shapes it into the non-linear **two moons** dataset.
 
