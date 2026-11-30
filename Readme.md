@@ -4,7 +4,7 @@ Just a couple of simple PyTorch notebooks I put together while learning the basi
 
 The main idea I wanted to test out here is how a Normalizing Flow takes a simple distribution (like a standard Gaussian) and warps it into a more complex distribution using invertible functions.
 
-## The Math (How I Understand It)
+## The Math
 
 ### 1. Change of Variables
 A normalizing flow learns an invertible function $f$ that maps a simple latent variable $z \sim p_Z(z)$ (usually a standard normal $\mathcal{N}(0, I)$) to our data $x = f(z)$.
@@ -55,7 +55,3 @@ You just need Python 3 and a few standard libraries:
 ```bash
 pip install torch matplotlib scikit-learn
 ```
-
-## How to Run
-
-Open either `.ipynb` file in Jupyter Notebook or Google Colab and run all the cells to train the models and see the plots.
